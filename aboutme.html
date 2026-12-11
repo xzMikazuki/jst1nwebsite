@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Justin | About Me</title>
+    <link rel="Icon" href="Images/Logo.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <a href="index.html">
+                    <img src="Images/Logo.png" class="logo"></a>
+                <ul id="sidemenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="work.html">Work</a></li>
+                    <li><a href="aboutme.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div id="about">
+                <div class="container">
+                    <div class="row">
+                        <div class="about-col-1">
+                            <img src="Images/2x2.png">
+                        </div>
+                        <div class="about-col-2">
+                            <h1 class="sub-title">About Me</h1>
+                            <p>Hi! I'm Justin F. Corpuz, a 19-year-old second-year BSIT student.
+                                I'm passionate about learning and developing my skills in programming,
+                                currently focusing on Java, C++, HTML, CSS, and JavaScript.
+                                I’m also dedicated to improving my abilities in graphic design and video editing.
+                                I enjoy working with tools like Adobe Photoshop, Adobe After Effects, DaVinci Resolve,
+                                and Adobe Premiere to create engaging visuals and multimedia content.
+                                I’m always eager to grow, explore new challenges, and expand my creative and technical
+                                knowledge.</p>
+
+                            <div class="tab-titles">
+                                <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                                <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                                <p class="tab-links" onclick="opentab('education')">Education</p>
+                            </div>
+                            <div class="tab-contents active-tab" id="skills">
+                                <ul>
+                                    <li><span>Picture editting</span></li>
+                                    </li>
+                                    <img width="48" height="48"
+                                        src="https://img.icons8.com/color/48/adobe-photoshop--v1.png"
+                                        alt="adobe-photoshop--v1" />
+                                    <img width="50" height="50" src="https://img.icons8.com/fluency/50/canva.png"
+                                        alt="canva" />
+                                    <img width="48" height="48"
+                                        src="https://img.icons8.com/color/48/adobe-illustrator.png"
+                                        alt="adobe-illustrator" />
+                                    </li>
+                                    <li><span>Video editting</span></li>
+                                    <li>
+                                        <img width="48" height="48"
+                                            src="https://img.icons8.com/color/48/adobe-after-effects--v1.png"
+                                            alt="adobe-after-effects--v1" />
+                                        <img width="48" height="48"
+                                            src="https://img.icons8.com/color/48/adobe-premiere-pro.png"
+                                            alt="adobe-premiere-pro" />
+                                        <img width="48" height="48" src="https://img.icons8.com/color/48/filmora.png"
+                                            alt="filmora" />
+                                    </li>
+
+                                </ul>
+                            </div>
+                            <div class="tab-contents" id="experience">
+                                <ul>
+                                    <li><span>2023</span><br>
+                                    OJT Senior Highschool
+                                    <p class="dropdown-btn" onclick="toggleDetails('ojt')">
+                                        <span id="icon-ojt">
+                                            <img width="32" height="32"
+                                                src="https://img.icons8.com/material-outlined/50/sort-up.png"
+                                                alt="sort-up" />
+                                        </span>
+                                    </p>
+                                    <div class="dropdown-content" id="ojt-details">
+                                        <p>OJT at Lou Arc Printing, Zaragoza, where I gained hands-on experience in
+                                            graphic design, tarpaulin printing, and the technical aspects of the
+                                            printing industry, enhancing my skills and creativity in real-world
+                                            projects.</p>
+                                    </div>
+                                    </li>
+                                    <li><span>2024</span></br>Graphic Designer online</li>
+                                </ul>
+                            </div>
+                            <div class="tab-contents" id="education">
+                                <ul>
+                                    <li>
+                                        <span>2023-2024</span><br>
+                                        Freshmen BSIT
+                                        <p class="dropdown-btn" onclick="toggleDetails('freshmen')">
+                                            <span id="icon-freshmen">
+                                                <img width="32" height="32"
+                                                    src="https://img.icons8.com/material-outlined/50/sort-up.png"
+                                                    alt="sort-up" />
+                                            </span>
+                                        </p>
+                                        <div class="dropdown-content" id="freshmen-details">
+                                            <p>BSIT at Nueva Ecija University of Science and Technology, Sumacab Campus,
+                                                as a freshmen at the university i learn a lot about programming like c++
+                                                and html, networking.</p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <span>2022-2023</span><br>
+                                        Grade 12 TVL-ICT
+                                        <p class="dropdown-btn" onclick="toggleDetails('grade12')">
+                                            <span id="icon-grade12">
+                                                <img width="32" height="32"
+                                                    src="https://img.icons8.com/material-outlined/50/sort-up.png"
+                                                    alt="sort-up" />
+                                            </span>
+                                        </p>
+                                        <div class="dropdown-content" id="grade12-details">
+                                            <p>Graduated Senior High School at Zaragoza National Highschool, learn how
+                                                to do networking css and basic java programming.</p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <span>2021-2022</span><br>
+                                        Grade 11 TVL-ICT
+                                        <p class="dropdown-btn" onclick="toggleDetails('grade11')">
+                                            <span id="icon-grade11">
+                                                <img width="32" height="32"
+                                                    src="https://img.icons8.com/material-outlined/50/sort-up.png"
+                                                    alt="sort-up" />
+                                            </span>
+                                        </p>
+                                        <div class="dropdown-content" id="grade11-details">
+                                            <p>Enrolled Grade 11 at Zaragoza National Highschool, learn how to build and
+                                                put parts of a computer together.</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+
+
+                            <script src="script.js"></script>
+                            <script src="https://kit.fontawesome.com/908d092420.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
